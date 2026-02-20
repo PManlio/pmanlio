@@ -27,7 +27,7 @@ People usually says that I'm a good listener. To be honest, I do believe that ev
 I try my best to connect with people and share thoughts, meditations and talks. That's what I like to call growth: **sharing experiences**.
 
 ### Software developer by day ☀️ Game Developer by night 🌙
-Oooh, finally the part for which you're here. Here're my skills
+Oooh, finally the part you're here for. Here're my skills
 
 #### Programming Languages && Databases
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" title="C" alt="C" width="35" height="35" />&nbsp;

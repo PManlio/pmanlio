@@ -16,8 +16,8 @@
 │   > Based in Italy 🇮🇹                                        │
 │                                                              │
 │   Started coding because I wanted to build                   │
-│   World of Warcraft when I was a child.                      |
-|   Still chasing that dream (LOL).                            │
+│   World of Warcraft when I was a child.                      │
+│   Still chasing that dream (LOL).                            │
 │                                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
@@ -40,7 +40,9 @@
 ---
 
 ### ⚡ Main Stack
+<div align="center">
 
+</div>
 <table>
 <tr>
 <th align="left">☀️ Day Job — Consulting</th>
